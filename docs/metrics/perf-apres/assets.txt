@@ -1,0 +1,43 @@
+      8,24 Mo  public/assets/items/book.webp
+      3,41 Mo  public/assets/sounds/bgm/piano3.ogg
+      3,34 Mo  public/assets/sounds/bgm/calm1.ogg
+      2,99 Mo  public/assets/sounds/bgm/calm3.ogg
+      2,48 Mo  public/assets/sounds/bgm/calm2.ogg
+      1,42 Mo  public/assets/items/hoe.webp
+      1,38 Mo  public/assets/items/axe.webp
+      1,18 Mo  public/assets/sounds/bgm/piano2.ogg
+      1,06 Mo  public/assets/mobs/boss/enderdragon.webp
+      0,83 Mo  public/assets/items/chests/ender_chest.webp
+      0,81 Mo  public/assets/mobs/axolotl/axolotl_pink.webp
+      0,77 Mo  public/assets/sounds/bgm/piano1.ogg
+      0,58 Mo  public/assets/mobs/hostile/phantom.webp
+      0,56 Mo  public/assets/mobs/axolotl/axolotl_green.webp
+      0,55 Mo  public/assets/skills/reading_icon.webp
+      0,53 Mo  public/assets/mobs/axolotl/axolotl_red.webp
+      0,50 Mo  public/assets/mobs/axolotl/axolotl_brown.webp
+      0,46 Mo  public/assets/mobs/axolotl/axolotl_cyan.webp
+      0,46 Mo  public/assets/mobs/axolotl/axolotl_black.webp
+      0,44 Mo  public/assets/skills/axolotl_blue.webp
+      0,44 Mo  public/assets/mobs/axolotl/axolotl_gold.webp
+      0,44 Mo  public/assets/mobs/axolotl/axolotl_blue.webp
+      0,35 Mo  public/assets/mobs/miniboss/elderguardian.webp
+      0,35 Mo  public/assets/mobs/hostile/blaze.webp
+      0,34 Mo  public/assets/mobs/hostile/guardian.webp
+      0,26 Mo  public/assets/mobs/boss/warden.webp
+      0,25 Mo  public/assets/mobs/friendly/glowsquid.webp
+      0,14 Mo  public/assets/items/chests/chest.webp
+      0,13 Mo  public/assets/mobs/friendly/squid.webp
+      0,13 Mo  public/assets/items/chests/trapped_chest.webp
+      0,11 Mo  public/assets/skills/cleaning_icon.webp
+      0,09 Mo  public/assets/mobs/hostile/ghast.webp
+      0,09 Mo  public/assets/mobs/friendly/allay.webp
+      0,08 Mo  public/assets/mobs/friendly/camel.webp
+      0,07 Mo  public/assets/mobs/friendly/nautilus.webp
+      0,06 Mo  public/assets/mobs/friendly/strider.webp
+      0,05 Mo  public/assets/mobs/friendly/sniffer.webp
+      0,05 Mo  public/assets/mobs/friendly/frog.webp
+
+Total WebP (32 fichiers) : 21,2 Mo
+Total musiques OGG (6 fichiers) : 14,2 Mo
+Dossier public/ : 51,7 Mo
+Build (dist/) : 52,1 Mo

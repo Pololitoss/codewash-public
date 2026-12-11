@@ -1,0 +1,837 @@
+{
+  "statistics": {
+    "detectionDate": "2026-11-19T15:07:50.222Z",
+    "formats": {
+      "javascript": {
+        "sources": {
+          "src/components/ui/SafeImage.jsx": {
+            "lines": 8,
+            "tokens": 104,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/PixelHeart.jsx": {
+            "lines": 17,
+            "tokens": 150,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ParentalVerificationModal.jsx": {
+            "lines": 33,
+            "tokens": 322,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/MobWithAura.jsx": {
+            "lines": 23,
+            "tokens": 117,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/AchievementToast.jsx": {
+            "lines": 30,
+            "tokens": 188,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/skills/SkillCard.jsx": {
+            "lines": 335,
+            "tokens": 4162,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/profile/ProfileCard.jsx": {
+            "lines": 70,
+            "tokens": 990,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/ResetModal.jsx": {
+            "lines": 51,
+            "tokens": 515,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/BugReportModal.jsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/SettingsDrawer.jsx": {
+            "lines": 54,
+            "tokens": 704,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer_old.jsx": {
+            "lines": 149,
+            "tokens": 1305,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 133,
+            "duplicatedTokens": 1357,
+            "percentage": 89.26,
+            "percentageTokens": 103.98,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer.jsx": {
+            "lines": 208,
+            "tokens": 1961,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 133,
+            "duplicatedTokens": 1357,
+            "percentage": 63.94,
+            "percentageTokens": 69.2,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/CosmeticsDrawer.jsx": {
+            "lines": 254,
+            "tokens": 2143,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 56,
+            "duplicatedTokens": 438,
+            "percentage": 22.05,
+            "percentageTokens": 20.44,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/soundManager.js": {
+            "lines": 287,
+            "tokens": 1816,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/mobDisplayUtils.js": {
+            "lines": 44,
+            "tokens": 250,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/gameUtils.js": {
+            "lines": 364,
+            "tokens": 4069,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/achievementUtils.js": {
+            "lines": 217,
+            "tokens": 1423,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/constants/assets.js": {
+            "lines": 37,
+            "tokens": 166,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/constants/achievements.js": {
+            "lines": 318,
+            "tokens": 2921,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/PhantomEvent.jsx": {
+            "lines": 7,
+            "tokens": 54,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 2507,
+          "tokens": 23363,
+          "sources": 20,
+          "clones": 2,
+          "duplicatedLines": 161,
+          "duplicatedTokens": 1576,
+          "percentage": 6.42,
+          "percentageTokens": 6.75,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "jsx": {
+        "sources": {
+          "src/components/ui/SafeImage.jsx": {
+            "lines": 20,
+            "tokens": 237,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/PixelHeart.jsx": {
+            "lines": 93,
+            "tokens": 848,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ParentalVerificationModal.jsx": {
+            "lines": 125,
+            "tokens": 1074,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 13,
+            "duplicatedTokens": 106,
+            "percentage": 10.4,
+            "percentageTokens": 9.87,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/MobWithAura.jsx": {
+            "lines": 57,
+            "tokens": 275,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/AchievementToast.jsx": {
+            "lines": 82,
+            "tokens": 585,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/skills/SkillCard.jsx": {
+            "lines": 778,
+            "tokens": 9222,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 16,
+            "duplicatedTokens": 168,
+            "percentage": 2.06,
+            "percentageTokens": 1.82,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/profile/ProfileCard.jsx": {
+            "lines": 142,
+            "tokens": 1709,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/ResetModal.jsx": {
+            "lines": 107,
+            "tokens": 960,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 13,
+            "duplicatedTokens": 106,
+            "percentage": 12.15,
+            "percentageTokens": 11.04,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/BugReportModal.jsx": {
+            "lines": 19,
+            "tokens": 172,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/SettingsDrawer.jsx": {
+            "lines": 67,
+            "tokens": 846,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer_old.jsx": {
+            "lines": 231,
+            "tokens": 1992,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 105,
+            "duplicatedTokens": 1110,
+            "percentage": 45.45,
+            "percentageTokens": 55.72,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer.jsx": {
+            "lines": 262,
+            "tokens": 2447,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 105,
+            "duplicatedTokens": 1110,
+            "percentage": 40.08,
+            "percentageTokens": 45.36,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/CosmeticsDrawer.jsx": {
+            "lines": 322,
+            "tokens": 3044,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 74,
+            "duplicatedTokens": 530,
+            "percentage": 22.98,
+            "percentageTokens": 17.41,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/constants/gameData.jsx": {
+            "lines": 417,
+            "tokens": 7395,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/PhantomEvent.jsx": {
+            "lines": 150,
+            "tokens": 1209,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/main.jsx": {
+            "lines": 10,
+            "tokens": 61,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 2882,
+          "tokens": 32076,
+          "sources": 16,
+          "clones": 7,
+          "duplicatedLines": 163,
+          "duplicatedTokens": 1565,
+          "percentage": 5.66,
+          "percentageTokens": 4.88,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "css": {
+        "sources": {
+          "src/index.css": {
+            "lines": 54,
+            "tokens": 233,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 54,
+          "tokens": 233,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 5443,
+      "tokens": 55672,
+      "sources": 37,
+      "clones": 9,
+      "duplicatedLines": 324,
+      "duplicatedTokens": 3141,
+      "percentage": 5.95,
+      "percentageTokens": 5.64,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "jsx",
+      "lines": 9,
+      "fragment": "mobSrc = HOSTILE_MOBS[mobName] || BOSS_MOBS[mobName] || MINIBOSS_MOBS[mobName] || themeData.assets.mobs[mobName];\n        if (!mobSrc) {\n            // Fallback to Zombie if the provided name is invalid (should not happen with proper state management)\n            displayMobName = 'Zombie';\n            mobSrc = HOSTILE_MOBS[displayMobName] || BASE_ASSETS.axolotls.Pink;\n        }\n    }\n    \n    // Add aura adjective to mob name when battling",
+      "tokens": 84,
+      "firstFile": {
+        "name": "src/components/skills/SkillCard.jsx",
+        "start": 178,
+        "end": 186,
+        "startLoc": {
+          "line": 178,
+          "column": 9,
+          "position": 2048
+        },
+        "endLoc": {
+          "line": 186,
+          "column": 52,
+          "position": 2132
+        }
+      },
+      "secondFile": {
+        "name": "src/components/skills/SkillCard.jsx",
+        "start": 169,
+        "end": 175,
+        "startLoc": {
+          "line": 169,
+          "column": 9,
+          "position": 1956
+        },
+        "endLoc": {
+          "line": 175,
+          "column": 11,
+          "position": 2037
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 14,
+      "fragment": ">\n                    <form onSubmit={handleSubmit} className=\"w-full\">\n                        <div className=\"relative w-full flex justify-center mb-4\" onClick={handleSlotClick}>\n                            <input\n                                ref={inputRef}\n                                type=\"text\"\n                                value={confirmText}\n                                onChange={handleInputChange}\n                                className=\"absolute inset-0 opacity-0 cursor-pointer\"\n                                autoFocus\n                                maxLength={correctWord.length}\n                            />\n                            <div className={`flex gap-1 justify-center cursor-pointer ${error ? 'animate-shake' : ''}`}>\n                                {correctWord",
+      "tokens": 106,
+      "firstFile": {
+        "name": "src/components/modals/ResetModal.jsx",
+        "start": 56,
+        "end": 69,
+        "startLoc": {
+          "line": 56,
+          "column": 130,
+          "position": 603
+        },
+        "endLoc": {
+          "line": 69,
+          "column": 45,
+          "position": 709
+        }
+      },
+      "secondFile": {
+        "name": "src/components/ui/ParentalVerificationModal.jsx",
+        "start": 79,
+        "end": 92,
+        "startLoc": {
+          "line": 79,
+          "column": 117,
+          "position": 740
+        },
+        "endLoc": {
+          "line": 92,
+          "column": 47,
+          "position": 846
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 134,
+      "fragment": "}\n        >\n            <div className=\"p-6 h-full flex flex-col\">\n                {/* Header */}\n                <div className=\"shrink-0 border-b-4 border-stone-600 pb-4 mb-4\">\n                    <h2 className=\"text-5xl text-yellow-400 font-bold uppercase tracking-widest mb-2 drop-shadow-md\">Achievements</h2>\n                    <div className=\"flex gap-6 text-stone-400 text-2xl\">\n                        <p>Total Level: <span className=\"text-white font-bold\">{totalLevels}</span></p>\n                        <p>Badges: <span className=\"text-yellow-400 font-bold\">{totalBadges}</span></p>\n                        <p>Achievements: <span className=\"text-green-400 font-bold\">{unlockedAchievements}/{totalAchievements}</span></p>\n                    </div>\n                </div>\n                \n                {/* Content Area - Single scrollable view */}\n                <div className=\"flex-1 overflow-y-auto pr-2 scrollbar-hide\">\n                    {/* Skill Badges Section */}\n                        <div className=\"grid grid-cols-2 gap-4\">\n                            {Object.keys(skills).map(key => {\n                                const userSkill = skills[key];\n                                const skillDifficulty = userSkill.difficulty || 1;\n                                const xpToLevel = calculateXPToLevel(skillDifficulty, userSkill.level);\n                                const xpPercent = Math.min(100, (userSkill.xp / xpToLevel) * 100);\n                                const skillConfig = SKILL_DATA.find(s => s.id === key);\n                                const legendaryCount = userSkill.level >= 180 ? Math.floor((userSkill.level - 160) / 20) : 0;\n                                \n                                return (\n                                    <div key={key} className=\"bg-black/40 p-4 rounded-xl border-2 border-stone-700\">\n                                        {/* Compact Skill Header */}\n                                        <div className=\"flex items-center gap-3 mb-3\">\n                                            {skillConfig && <SafeImage src={skillConfig.img} alt={key} className=\"w-12 h-12 object-contain shrink-0\" />}\n                                            <div className=\"flex-1 min-w-0\">\n                                                <div className=\"flex justify-between items-center mb-1\">\n                                                    <h3 className=\"text-2xl font-bold text-white tracking-wide truncate\">{key.toUpperCase()}</h3>\n                                                    <span className=\"text-stone-400 text-xl font-bold ml-2 shrink-0\">Lvl {userSkill.level}</span>\n                                                </div>\n                                                <div className=\"w-full h-3 bg-stone-900 rounded-full border border-stone-600 relative overflow-hidden\">\n                                                    <div className=\"h-full bg-gradient-to-r from-green-600 to-green-400 transition-all duration-500\" style={{ width: `${xpPercent}%` }}></div>\n                                                </div>\n                                            </div>\n                                        </div>\n                                        \n                                        {/* Compact Badge Row */}\n                                        <div className=\"flex flex-wrap gap-2 items-center\">\n                                            {BADGE_TIERS.map((tier) => {\n                                                const isUnlocked = userSkill.level >= tier.level;\n                                                return (\n                                                    <div \n                                                        key={tier.level}\n                                                        className=\"group relative\"\n                                                        title={`${tier.title} - Level ${tier.level}`}\n                                                    >\n                                                        <div className={`w-11 h-11 border-2 rounded-lg flex items-center justify-center transition-all duration-300 ${\n                                                            isUnlocked \n                                                                ? 'border-yellow-500 bg-stone-800 shadow-md hover:scale-110' \n                                                                : 'border-stone-600 bg-stone-900/50 opacity-50 grayscale'\n                                                        }`}>\n                                                            {isUnlocked ? (\n                                                                <SafeImage src={BASE_ASSETS.badges[tier.title]} className=\"w-8 h-8 object-contain\" />\n                                                            ) : (\n                                                                <Lock size={16} className=\"text-stone-500\" />\n                                                            )}\n                                                        </div>\n                                                        {/* Tooltip */}\n                                                        <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                                                            {tier.title} (Lvl {tier.level})\n                                                        </div>\n                                                    </div>\n                                                );\n                                            })}\n                                            \n                                            {/* LEGENDARY Badge(s) */}\n                                            {legendaryCount > 0 && (\n                                                <div \n                                                    className=\"group relative\"\n                                                    title=\"LEGENDARY!\"\n                                                >\n                                                    <div className=\"w-11 h-11 border-2 rounded-lg flex items-center justify-center border-yellow-500 bg-gradient-to-br from-yellow-900 to-stone-800 shadow-lg relative hover:scale-110 transition-all duration-300\">\n                                                        <SafeImage src={BASE_ASSETS.badges.Legendary} className=\"w-8 h-8 object-contain\" />\n                                                        {legendaryCount >= 2 && (\n                                                            <div className=\"absolute -top-1 -right-1 w-5 h-5 bg-red-600 border border-yellow-400 rounded-full flex items-center justify-center\">\n                                                                <span className=\"text-white font-bold text-xs\">{legendaryCount}</span>\n                                                            </div>\n                                                        )}\n                                                    </div>\n                                                    <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                                                        LEGENDARY! (Lvl 180+)\n                                                    </div>\n                                                </div>\n                                            )}\n                                        </div>\n                                    </div>\n                                );\n                            })}\n                        </div>\n                    \n                    {/* Special Achievements Section */}\n                    <div className=\"mt-8\">\n                        <h3 className=\"text-3xl text-yellow-400 font-bold uppercase tracking-widest mb-4 border-b-2 border-stone-600 pb-2\">\n                            Special Achievements\n                        </h3>\n                        <div className=\"grid grid-cols-6 gap-3\">\n                            {Object.values(ACHIEVEMENTS).map((achievement, index) => {\n                                const Icon = achievement.icon;\n                                const unlocked = isAchievementUnlocked(achievement.id, stats, skills);\n                                \n                                // For tiered achievements\n                                let currentTierIndex = -1;\n                                let nextTier = null;\n                                let progress = 0;\n                                let tierProgress = 0;\n                                let displayName = achievement.name;\n                                let tierColor = null;\n                                \n                                if (achievement.isTiered) {\n                                    currentTierIndex = getCurrentTier(achievement.id, stats, skills);\n                                    nextTier = getNextTier(achievement.id, stats, skills);\n                                    progress = achievement.getProgress(stats, skills);\n                                    tierProgress = getTierProgress(achievement.id, stats, skills);\n                                    displayName = getAchievementDisplayName(achievement.id, stats, skills);\n                                    \n                                    if (unlocked && currentTierIndex >= 0) {\n                                        tierColor = TIER_COLORS[currentTierIndex + 1];\n                                    }\n                                }\n                                \n                                // Calculate tooltip position (grid-cols-6)\n                                const columnIndex = index % ACHIEVEMENT_GRID_COLUMNS;\n                                const tooltipPosition = columnIndex >= TOOLTIP_POSITION_THRESHOLD ? 'right-full mr-2' : 'left-full ml-2';\n                                \n                                return (\n                                    <div key={achievement.id} className=\"relative group\">\n                                        {/* Achievement Square */}\n                                        <div \n                                            className={`w-16 h-16 rounded-lg border-2 flex items-center justify-center transition-all duration-300 cursor-pointer ",
+      "tokens": 1357,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 41,
+        "end": 174,
+        "startLoc": {
+          "line": 41,
+          "column": 40,
+          "position": 439
+        },
+        "endLoc": {
+          "line": 174,
+          "column": 163,
+          "position": 1796
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 85,
+        "end": 181,
+        "startLoc": {
+          "line": 85,
+          "column": 27,
+          "position": 739
+        },
+        "endLoc": {
+          "line": 181,
+          "column": 92,
+          "position": 1640
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 13,
+      "fragment": "const totalLevels = Object.values(skills).reduce((acc, s) => acc + s.level, 0);\n    \n    // Calculate total badges earned\n    const totalBadges = Object.values(skills).reduce((acc, skill) => {\n        let count = BADGE_TIERS.filter(tier => skill.level >= tier.level).length;\n        if (skill.level >= 180) {\n            const legendaryCount = Math.floor((skill.level - 160) / 20);\n            count += legendaryCount;\n        }\n        return acc + count;\n    }, 0);\n    \n    // Count unlocked achievements",
+      "tokens": 172,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 20,
+        "end": 32,
+        "startLoc": {
+          "line": 20,
+          "column": 5,
+          "position": 166
+        },
+        "endLoc": {
+          "line": 32,
+          "column": 35,
+          "position": 338
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 40,
+        "end": 52,
+        "startLoc": {
+          "line": 40,
+          "column": 5,
+          "position": 298
+        },
+        "endLoc": {
+          "line": 52,
+          "column": 11,
+          "position": 470
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 15,
+      "fragment": ";\n    \n    return (\n        <div \n            className={`fixed h-full w-[75%] md:w-[60%] bg-[#1a1a1a]/95 backdrop-blur-md z-50 border-l-4 border-stone-600 shadow-2xl transition-transform duration-300 ease-in-out ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}\n            style={{ top: 0, right: 0 }}\n        >\n            <div className=\"p-6 h-full flex flex-col\">\n                {/* Header */}\n                <div className=\"shrink-0 border-b-4 border-stone-600 pb-4 mb-4\">\n                    <h2 className=\"text-5xl text-yellow-400 font-bold uppercase tracking-widest mb-2 drop-shadow-md\">Achievements</h2>\n                    <div className=\"flex gap-6 text-stone-400 text-2xl\">\n                        <p>Total Level: <span className=\"text-white font-bold\">{totalLevels}</span></p>\n                        <p>Badges: <span className=\"text-yellow-400 font-bold\">{totalBadges}</span></p>\n                        <",
+      "tokens": 157,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 36,
+        "end": 50,
+        "startLoc": {
+          "line": 36,
+          "column": 63,
+          "position": 394
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 26,
+          "position": 551
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 50,
+        "end": 64,
+        "startLoc": {
+          "line": 50,
+          "column": 10,
+          "position": 465
+        },
+        "endLoc": {
+          "line": 64,
+          "column": 23,
+          "position": 622
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 80,
+      "fragment": "\">\n                            {Object.keys(skills).map(key => {\n                                const userSkill = skills[key];\n                                const skillDifficulty = userSkill.difficulty || 1;\n                                const xpToLevel = calculateXPToLevel(skillDifficulty, userSkill.level);\n                                const xpPercent = Math.min(100, (userSkill.xp / xpToLevel) * 100);\n                                const skillConfig = SKILL_DATA.find(s => s.id === key);\n                                const legendaryCount = userSkill.level >= 180 ? Math.floor((userSkill.level - 160) / 20) : 0;\n                                \n                                return (\n                                    <div key={key} className=\"bg-black/40 p-4 rounded-xl border-2 border-stone-700\">\n                                        {/* Compact Skill Header */}\n                                        <div className=\"flex items-center gap-3 mb-3\">\n                                            {skillConfig && <SafeImage src={skillConfig.img} alt={key} className=\"w-12 h-12 object-contain shrink-0\" />}\n                                            <div className=\"flex-1 min-w-0\">\n                                                <div className=\"flex justify-between items-center mb-1\">\n                                                    <h3 className=\"text-2xl font-bold text-white tracking-wide truncate\">{key.toUpperCase()}</h3>\n                                                    <span className=\"text-stone-400 text-xl font-bold ml-2 shrink-0\">Lvl {userSkill.level}</span>\n                                                </div>\n                                                <div className=\"w-full h-3 bg-stone-900 rounded-full border border-stone-600 relative overflow-hidden\">\n                                                    <div className=\"h-full bg-gradient-to-r from-green-600 to-green-400 transition-all duration-500\" style={{ width: `${xpPercent}%` }}></div>\n                                                </div>\n                                            </div>\n                                        </div>\n                                        \n                                        {/* Compact Badge Row */}\n                                        <div className=\"flex flex-wrap gap-2 items-center\">\n                                            {BADGE_TIERS.map((tier) => {\n                                                const isUnlocked = userSkill.level >= tier.level;\n                                                return (\n                                                    <div \n                                                        key={tier.level}\n                                                        className=\"group relative\"\n                                                        title={`${tier.title} - Level ${tier.level}`}\n                                                    >\n                                                        <div className={`w-11 h-11 border-2 rounded-lg flex items-center justify-center transition-all duration-300 ${\n                                                            isUnlocked \n                                                                ? 'border-yellow-500 bg-stone-800 shadow-md hover:scale-110' \n                                                                : 'border-stone-600 bg-stone-900/50 opacity-50 grayscale'\n                                                        }`}>\n                                                            {isUnlocked ? (\n                                                                <SafeImage src={BASE_ASSETS.badges[tier.title]} className=\"w-8 h-8 object-contain\" />\n                                                            ) : (\n                                                                <Lock size={16} className=\"text-stone-500\" />\n                                                            )}\n                                                        </div>\n                                                        {/* Tooltip */}\n                                                        <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                                                            {tier.title} (Lvl {tier.level})\n                                                        </div>\n                                                    </div>\n                                                );\n                                            })}\n                                            \n                                            {/* LEGENDARY Badge(s) */}\n                                            {legendaryCount > 0 && (\n                                                <div \n                                                    className=\"group relative\"\n                                                    title=\"LEGENDARY!\"\n                                                >\n                                                    <div className=\"w-11 h-11 border-2 rounded-lg flex items-center justify-center border-yellow-500 bg-gradient-to-br from-yellow-900 to-stone-800 shadow-lg relative hover:scale-110 transition-all duration-300\">\n                                                        <SafeImage src={BASE_ASSETS.badges.Legendary} className=\"w-8 h-8 object-contain\" />\n                                                        {legendaryCount >= 2 && (\n                                                            <div className=\"absolute -top-1 -right-1 w-5 h-5 bg-red-600 border border-yellow-400 rounded-full flex items-center justify-center\">\n                                                                <span className=\"text-white font-bold text-xs\">{legendaryCount}</span>\n                                                            </div>\n                                                        )}\n                                                    </div>\n                                                    <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                                                        LEGENDARY! (Lvl 180+)\n                                                    </div>\n                                                </div>\n                                            )}\n                                        </div>\n                                    </div>\n                                );\n                            })}\n                        </div>\n                    \n                    {",
+      "tokens": 781,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 57,
+        "end": 136,
+        "startLoc": {
+          "line": 57,
+          "column": 63,
+          "position": 621
+        },
+        "endLoc": {
+          "line": 136,
+          "column": 22,
+          "position": 1402
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 95,
+        "end": 173,
+        "startLoc": {
+          "line": 95,
+          "column": 50,
+          "position": 797
+        },
+        "endLoc": {
+          "line": 173,
+          "column": 22,
+          "position": 1576
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 29,
+      "fragment": "}\n                                                >\n                                                    <IconComponent \n                                                        size={32} \n                                                        className={`${!unlocked ? 'text-slate-600' : 'text-slate-300'}`}\n                                                    />\n                                                </div>\n                                                {!unlocked && (\n                                                    <Info size={16} className=\"text-slate-500\" />\n                                                )}\n                                            </div>\n                                            {/* Name and Description - Center Aligned */}\n                                            <div className=\"text-center\">\n                                                <div className={`text-sm font-bold ${!unlocked ? 'text-slate-500' : 'text-yellow-400'}`}>\n                                                    {effect.name}\n                                                </div>\n                                                <div className={`text-xs ${!unlocked ? 'text-slate-600' : 'text-slate-400'}`}>\n                                                    {effect.description}\n                                                </div>\n                                            </div>\n                                            {isSelected && (\n                                                <div className=\"absolute top-1 right-1 bg-yellow-400 text-black text-[9px] font-bold px-1.5 py-0.5 rounded\">\n                                                    ACTIVE\n                                                </div>\n                                            )}\n                                        </div>\n                                    </button>\n                                    {/* Achievement Info Popup - CSS hover/focus based */}\n                                    <div className={`absolute z-50 ",
+      "tokens": 219,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 259,
+        "end": 287,
+        "startLoc": {
+          "line": 259,
+          "column": 152,
+          "position": 2563
+        },
+        "endLoc": {
+          "line": 287,
+          "column": 68,
+          "position": 2782
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 118,
+        "end": 184,
+        "startLoc": {
+          "line": 118,
+          "column": 52,
+          "position": 1412
+        },
+        "endLoc": {
+          "line": 184,
+          "column": 79,
+          "position": 1942
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 15,
+      "fragment": "}\n                                        }}\n                                        disabled={!unlocked}\n                                        className={`relative p-3 rounded-lg border-2 transition-all duration-300 w-full ${\n                                            !unlocked \n                                                ? 'bg-slate-800/50 border-slate-600 opacity-70 cursor-not-allowed' \n                                                : isSelected\n                                                    ? 'bg-yellow-900/30 border-yellow-400 ring-2 ring-yellow-400/20'\n                                                    : 'bg-slate-800/70 border-slate-600 hover:border-yellow-400/50 hover:scale-105'\n                                        }`}\n                                    >\n                                        <div className=\"flex flex-col gap-2 items-center\">\n                                            {/* Effect Preview with Info Icon */}\n                                            <div className=\"flex items-center justify-center gap-2\">\n                                                <",
+      "tokens": 72,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 244,
+        "end": 258,
+        "startLoc": {
+          "line": 244,
+          "column": 45,
+          "position": 2478
+        },
+        "endLoc": {
+          "line": 258,
+          "column": 50,
+          "position": 2550
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 128,
+        "end": 142,
+        "startLoc": {
+          "line": 128,
+          "column": 45,
+          "position": 1499
+        },
+        "endLoc": {
+          "line": 142,
+          "column": 50,
+          "position": 1571
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 24,
+      "fragment": "<IconComponent \n                                                        size={32} \n                                                        className={`${!unlocked ? 'text-slate-600' : 'text-slate-300'}`}\n                                                    />\n                                                </div>\n                                                {!unlocked && (\n                                                    <Info size={16} className=\"text-slate-500\" />\n                                                )}\n                                            </div>\n                                            {/* Name and Description - Center Aligned */}\n                                            <div className=\"text-center\">\n                                                <div className={`text-sm font-bold ${!unlocked ? 'text-slate-500' : 'text-yellow-400'}`}>\n                                                    {effect.name}\n                                                </div>\n                                                <div className={`text-xs ${!unlocked ? 'text-slate-600' : 'text-slate-400'}`}>\n                                                    {effect.description}\n                                                </div>\n                                            </div>\n                                            {isSelected && (\n                                                <div className=\"absolute top-1 right-1 bg-yellow-400 text-black text-[9px] font-bold px-1.5 py-0.5 rounded\">\n                                                    ACTIVE\n                                                </div>\n                                            )}\n                                        </",
+      "tokens": 193,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 261,
+        "end": 284,
+        "startLoc": {
+          "line": 261,
+          "column": 53,
+          "position": 2568
+        },
+        "endLoc": {
+          "line": 284,
+          "column": 43,
+          "position": 2761
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 154,
+        "end": 178,
+        "startLoc": {
+          "line": 154,
+          "column": 53,
+          "position": 1700
+        },
+        "endLoc": {
+          "line": 178,
+          "column": 46,
+          "position": 1895
+        }
+      }
+    }
+  ]
+}

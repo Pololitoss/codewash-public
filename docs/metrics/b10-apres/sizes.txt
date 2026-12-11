@@ -1,0 +1,31 @@
+github.com/AlDanial/cloc v 2.12  T=0.03 s (804.3 files/s, 304677.7 lines/s)
+--------------------------------------------------------------------------------------------------
+File                                                           blank        comment           code
+--------------------------------------------------------------------------------------------------
+src/App.jsx                                                      139            144           1536
+src/components/ui/GlobalStyles.jsx                                83             50           1169
+src/constants/gameData.jsx                                        24             18           1088
+src/components/skills/SkillCard.jsx                               61             69           1081
+src/components/drawers/CosmeticsDrawer.jsx                        13              4            451
+src/components/drawers/MenuDrawer.jsx                             19              5            329
+src/constants/achievements.js                                     29             19            318
+src/utils/gameUtils.js                                            48             58            313
+src/components/drawers/MenuDrawer_old.jsx                         11              4            267
+src/components/profile/ProfileCard.jsx                            13              2            222
+src/utils/soundManager.js                                         39             76            183
+src/utils/achievementUtils.js                                     32             73            131
+src/components/modals/ResetModal.jsx                               9              0            129
+src/components/ui/ParentalVerificationModal.jsx                   11              5            128
+src/components/PhantomEvent.jsx                                   22             15            125
+src/components/drawers/SettingsDrawer.jsx                          5              0            119
+src/components/ui/PixelHeart.jsx                                   8             13             77
+src/components/ui/AchievementToast.jsx                             9              5             66
+src/components/ui/MobWithAura.jsx                                  4             18             43
+src/utils/mobDisplayUtils.js                                       5             13             35
+src/components/ui/SafeImage.jsx                                    4              1             30
+src/constants/assets.js                                            2             12             23
+src/components/modals/BugReportModal.jsx                           3              0             21
+src/main.jsx                                                       1              0              9
+--------------------------------------------------------------------------------------------------
+SUM:                                                             594            604           7893
+--------------------------------------------------------------------------------------------------

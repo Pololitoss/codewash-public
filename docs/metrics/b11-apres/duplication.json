@@ -1,0 +1,909 @@
+{
+  "statistics": {
+    "detectionDate": "2026-11-29T15:30:48.230Z",
+    "formats": {
+      "javascript": {
+        "sources": {
+          "src/components/ui/SafeImage.jsx": {
+            "lines": 18,
+            "tokens": 111,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/PixelHeart.jsx": {
+            "lines": 17,
+            "tokens": 150,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ParentalVerificationModal.jsx": {
+            "lines": 46,
+            "tokens": 324,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/MobWithAura.jsx": {
+            "lines": 23,
+            "tokens": 118,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/AchievementToast.jsx": {
+            "lines": 26,
+            "tokens": 180,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/profile/ProfileCard.jsx": {
+            "lines": 150,
+            "tokens": 1074,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/ResetModal.jsx": {
+            "lines": 80,
+            "tokens": 547,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/BugReportModal.jsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/SettingsDrawer.jsx": {
+            "lines": 96,
+            "tokens": 738,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer_old.jsx": {
+            "lines": 194,
+            "tokens": 1365,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer.jsx": {
+            "lines": 291,
+            "tokens": 2049,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/CosmeticsDrawer.jsx": {
+            "lines": 296,
+            "tokens": 2166,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 66,
+            "duplicatedTokens": 442,
+            "percentage": 22.3,
+            "percentageTokens": 20.41,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/soundManager.js": {
+            "lines": 298,
+            "tokens": 1803,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/mobDisplayUtils.js": {
+            "lines": 53,
+            "tokens": 260,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/gameUtils.js": {
+            "lines": 419,
+            "tokens": 4123,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/utils/achievementUtils.js": {
+            "lines": 236,
+            "tokens": 1436,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/constants/assets.js": {
+            "lines": 37,
+            "tokens": 167,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/constants/achievements.js": {
+            "lines": 366,
+            "tokens": 3001,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/PhantomEvent.jsx": {
+            "lines": 7,
+            "tokens": 54,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 2654,
+          "tokens": 19669,
+          "sources": 19,
+          "clones": 1,
+          "duplicatedLines": 33,
+          "duplicatedTokens": 221,
+          "percentage": 1.24,
+          "percentageTokens": 1.12,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "jsx": {
+        "sources": {
+          "src/components/ui/SafeImage.jsx": {
+            "lines": 35,
+            "tokens": 248,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/PixelHeart.jsx": {
+            "lines": 98,
+            "tokens": 854,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/ParentalVerificationModal.jsx": {
+            "lines": 144,
+            "tokens": 1087,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 18,
+            "duplicatedTokens": 108,
+            "percentage": 12.5,
+            "percentageTokens": 9.94,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/MobWithAura.jsx": {
+            "lines": 65,
+            "tokens": 282,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/ui/AchievementToast.jsx": {
+            "lines": 80,
+            "tokens": 575,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/profile/ProfileCard.jsx": {
+            "lines": 237,
+            "tokens": 1807,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/ResetModal.jsx": {
+            "lines": 138,
+            "tokens": 992,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 18,
+            "duplicatedTokens": 108,
+            "percentage": 13.04,
+            "percentageTokens": 10.89,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/modals/BugReportModal.jsx": {
+            "lines": 24,
+            "tokens": 177,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/SettingsDrawer.jsx": {
+            "lines": 124,
+            "tokens": 895,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 174,
+            "percentage": 20.97,
+            "percentageTokens": 19.44,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer_old.jsx": {
+            "lines": 282,
+            "tokens": 2064,
+            "sources": 1,
+            "clones": 7,
+            "duplicatedLines": 118,
+            "duplicatedTokens": 997,
+            "percentage": 41.84,
+            "percentageTokens": 48.3,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/MenuDrawer.jsx": {
+            "lines": 353,
+            "tokens": 2543,
+            "sources": 1,
+            "clones": 7,
+            "duplicatedLines": 118,
+            "duplicatedTokens": 997,
+            "percentage": 33.43,
+            "percentageTokens": 39.21,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/drawers/CosmeticsDrawer.jsx": {
+            "lines": 468,
+            "tokens": 3179,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 82,
+            "duplicatedTokens": 534,
+            "percentage": 17.52,
+            "percentageTokens": 16.8,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/components/PhantomEvent.jsx": {
+            "lines": 162,
+            "tokens": 1217,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "src/main.jsx": {
+            "lines": 10,
+            "tokens": 66,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 2220,
+          "tokens": 15986,
+          "sources": 14,
+          "clones": 11,
+          "duplicatedLines": 190,
+          "duplicatedTokens": 1459,
+          "percentage": 8.56,
+          "percentageTokens": 9.13,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "css": {
+        "sources": {
+          "src/index.css": {
+            "lines": 54,
+            "tokens": 233,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 54,
+          "tokens": 233,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 4928,
+      "tokens": 35888,
+      "sources": 34,
+      "clones": 12,
+      "duplicatedLines": 223,
+      "duplicatedTokens": 1680,
+      "percentage": 4.53,
+      "percentageTokens": 4.68,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "jsx",
+      "lines": 19,
+      "fragment": ">\n          <form onSubmit={handleSubmit} className=\"w-full\">\n            <div\n              className=\"relative w-full flex justify-center mb-4\"\n              onClick={handleSlotClick}\n            >\n              <input\n                ref={inputRef}\n                type=\"text\"\n                value={confirmText}\n                onChange={handleInputChange}\n                className=\"absolute inset-0 opacity-0 cursor-pointer\"\n                autoFocus\n                maxLength={correctWord.length}\n              />\n              <div\n                className={`flex gap-1 justify-center cursor-pointer ${error ? 'animate-shake' : ''}`}\n              >\n                {correctWord",
+      "tokens": 108,
+      "firstFile": {
+        "name": "src/components/modals/ResetModal.jsx",
+        "start": 72,
+        "end": 90,
+        "startLoc": {
+          "line": 72,
+          "column": 14,
+          "position": 626
+        },
+        "endLoc": {
+          "line": 90,
+          "column": 29,
+          "position": 734
+        }
+      },
+      "secondFile": {
+        "name": "src/components/ui/ParentalVerificationModal.jsx",
+        "start": 87,
+        "end": 105,
+        "startLoc": {
+          "line": 87,
+          "column": 15,
+          "position": 746
+        },
+        "endLoc": {
+          "line": 105,
+          "column": 31,
+          "position": 854
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 14,
+      "fragment": "* 100)}%\n                  </span>\n                </div>\n                <input\n                  type=\"range\"\n                  min=\"0\"\n                  max=\"1\"\n                  step=\"0.05\"\n                  value={sfxVol}\n                  onChange={(e) => setSfxVol(parseFloat(e.target.value))}\n                  className=\"h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-yellow-400\"\n                />\n              </div>\n            </",
+      "tokens": 87,
+      "firstFile": {
+        "name": "src/components/drawers/SettingsDrawer.jsx",
+        "start": 90,
+        "end": 103,
+        "startLoc": {
+          "line": 90,
+          "column": 40,
+          "position": 669
+        },
+        "endLoc": {
+          "line": 103,
+          "column": 15,
+          "position": 756
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/SettingsDrawer.jsx",
+        "start": 73,
+        "end": 86,
+        "startLoc": {
+          "line": 73,
+          "column": 40,
+          "position": 525
+        },
+        "endLoc": {
+          "line": 86,
+          "column": 16,
+          "position": 612
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 16,
+      "fragment": "const totalLevels = Object.values(skills).reduce(\n    (acc, s) => acc + s.level,\n    0,\n  );\n\n  // Calculate total badges earned\n  const totalBadges = Object.values(skills).reduce((acc, skill) => {\n    let count = BADGE_TIERS.filter((tier) => skill.level >= tier.level).length;\n    if (skill.level >= 180) {\n      const legendaryCount = Math.floor((skill.level - 160) / 20);\n      count += legendaryCount;\n    }\n    return acc + count;\n  }, 0);\n\n  // Count unlocked achievements",
+      "tokens": 178,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 24,
+        "end": 39,
+        "startLoc": {
+          "line": 24,
+          "column": 3,
+          "position": 166
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 33,
+          "position": 344
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 40,
+        "end": 55,
+        "startLoc": {
+          "line": 40,
+          "column": 3,
+          "position": 302
+        },
+        "endLoc": {
+          "line": 55,
+          "column": 9,
+          "position": 480
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 23,
+      "fragment": ";\n\n  return (\n    <div\n      className={`fixed h-full w-[75%] md:w-[60%] bg-[#1a1a1a]/95 backdrop-blur-md z-50 border-l-4 border-stone-600 shadow-2xl transition-transform duration-300 ease-in-out ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}\n      style={{ top: 0, right: 0 }}\n    >\n      <div className=\"p-6 h-full flex flex-col\">\n        {/* Header */}\n        <div className=\"shrink-0 border-b-4 border-stone-600 pb-4 mb-4\">\n          <h2 className=\"text-5xl text-yellow-400 font-bold uppercase tracking-widest mb-2 drop-shadow-md\">\n            Achievements\n          </h2>\n          <div className=\"flex gap-6 text-stone-400 text-2xl\">\n            <p>\n              Total Level:{' '}\n              <span className=\"text-white font-bold\">{totalLevels}</span>\n            </p>\n            <p>\n              Badges:{' '}\n              <span className=\"text-yellow-400 font-bold\">{totalBadges}</span>\n            </p>\n            <",
+      "tokens": 176,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 43,
+        "end": 65,
+        "startLoc": {
+          "line": 43,
+          "column": 61,
+          "position": 402
+        },
+        "endLoc": {
+          "line": 65,
+          "column": 14,
+          "position": 578
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 53,
+        "end": 75,
+        "startLoc": {
+          "line": 53,
+          "column": 8,
+          "position": 476
+        },
+        "endLoc": {
+          "line": 75,
+          "column": 13,
+          "position": 652
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 9,
+      "fragment": "\">\n            {Object.keys(skills).map((key) => {\n              const userSkill = skills[key];\n              const skillDifficulty = userSkill.difficulty || 1;\n              const xpToLevel = calculateXPToLevel(\n                skillDifficulty,\n                userSkill.level,\n              );\n              const xpPercent = Math.min(100, (userSkill.xp / xpToLevel) * 100)",
+      "tokens": 102,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 77,
+        "end": 85,
+        "startLoc": {
+          "line": 77,
+          "column": 49,
+          "position": 659
+        },
+        "endLoc": {
+          "line": 85,
+          "column": 80,
+          "position": 761
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 106,
+        "end": 116,
+        "startLoc": {
+          "line": 106,
+          "column": 38,
+          "position": 825
+        },
+        "endLoc": {
+          "line": 116,
+          "column": 52,
+          "position": 930
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 10,
+      "fragment": ");\n              const skillConfig = SKILL_DATA.find((s) => s.id === key);\n              const legendaryCount =\n                userSkill.level >= 180\n                  ? Math.floor((userSkill.level - 160) / 20)\n                  : 0;\n\n              return (\n                <div\n                  ",
+      "tokens": 83,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 85,
+        "end": 94,
+        "startLoc": {
+          "line": 85,
+          "column": 79,
+          "position": 761
+        },
+        "endLoc": {
+          "line": 94,
+          "column": 19,
+          "position": 844
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 117,
+        "end": 126,
+        "startLoc": {
+          "line": 117,
+          "column": 17,
+          "position": 933
+        },
+        "endLoc": {
+          "line": 126,
+          "column": 21,
+          "position": 1016
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 27,
+      "fragment": "/>\n                    )}\n                    <div className=\"flex-1 min-w-0\">\n                      <div className=\"flex justify-between items-center mb-1\">\n                        <h3 className=\"text-2xl font-bold text-white tracking-wide truncate\">\n                          {key.toUpperCase()}\n                        </h3>\n                        <span className=\"text-stone-400 text-xl font-bold ml-2 shrink-0\">\n                          Lvl {userSkill.level}\n                        </span>\n                      </div>\n                      <div className=\"w-full h-3 bg-stone-900 rounded-full border border-stone-600 relative overflow-hidden\">\n                        <div\n                          className=\"h-full bg-gradient-to-r from-green-600 to-green-400 transition-all duration-500\"\n                          style={{ width: `${xpPercent}%` }}\n                        ></div>\n                      </div>\n                    </div>\n                  </div>\n\n                  {/* Compact Badge Row */}\n                  <div className=\"flex flex-wrap gap-2 items-center\">\n                    {BADGE_TIERS.map((tier) => {\n                      const isUnlocked = userSkill.level >= tier.level;\n                      return (\n                        <div\n                          ",
+      "tokens": 199,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 104,
+        "end": 130,
+        "startLoc": {
+          "line": 104,
+          "column": 23,
+          "position": 907
+        },
+        "endLoc": {
+          "line": 130,
+          "column": 27,
+          "position": 1106
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 136,
+        "end": 162,
+        "startLoc": {
+          "line": 136,
+          "column": 25,
+          "position": 1079
+        },
+        "endLoc": {
+          "line": 162,
+          "column": 29,
+          "position": 1278
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 19,
+      "fragment": "/>\n                            ) : (\n                              <Lock size={16} className=\"text-stone-500\" />\n                            )}\n                          </div>\n                          {/* Tooltip */}\n                          <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                            {tier.title} (Lvl {tier.level})\n                          </div>\n                        </div>\n                      );\n                    })}\n\n                    {/* LEGENDARY Badge(s) */}\n                    {legendaryCount > 0 && (\n                      <div className=\"group relative\" title=\"LEGENDARY!\">\n                        <div className=\"w-11 h-11 border-2 rounded-lg flex items-center justify-center border-yellow-500 bg-gradient-to-br from-yellow-900 to-stone-800 shadow-lg relative hover:scale-110 transition-all duration-300\">\n                          <SafeImage\n                            ",
+      "tokens": 137,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 145,
+        "end": 163,
+        "startLoc": {
+          "line": 145,
+          "column": 31,
+          "position": 1196
+        },
+        "endLoc": {
+          "line": 163,
+          "column": 29,
+          "position": 1333
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 177,
+        "end": 195,
+        "startLoc": {
+          "line": 177,
+          "column": 33,
+          "position": 1368
+        },
+        "endLoc": {
+          "line": 195,
+          "column": 31,
+          "position": 1505
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 21,
+      "fragment": "/>\n                          {legendaryCount >= 2 && (\n                            <div className=\"absolute -top-1 -right-1 w-5 h-5 bg-red-600 border border-yellow-400 rounded-full flex items-center justify-center\">\n                              <span className=\"text-white font-bold text-xs\">\n                                {legendaryCount}\n                              </span>\n                            </div>\n                          )}\n                        </div>\n                        <div className=\"absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-1 bg-black/90 text-white text-xs rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-10\">\n                          LEGENDARY! (Lvl 180+)\n                        </div>\n                      </div>\n                    )}\n                  </div>\n                </div>\n              );\n            })}\n          </div>\n\n          {",
+      "tokens": 122,
+      "firstFile": {
+        "name": "src/components/drawers/MenuDrawer.jsx",
+        "start": 165,
+        "end": 185,
+        "startLoc": {
+          "line": 165,
+          "column": 27,
+          "position": 1350
+        },
+        "endLoc": {
+          "line": 185,
+          "column": 12,
+          "position": 1472
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/MenuDrawer_old.jsx",
+        "start": 197,
+        "end": 216,
+        "startLoc": {
+          "line": 197,
+          "column": 29,
+          "position": 1522
+        },
+        "endLoc": {
+          "line": 216,
+          "column": 12,
+          "position": 1643
+        }
+      }
+    },
+    {
+      "format": "javascript",
+      "lines": 34,
+      "fragment": "}\n                        >\n                          <IconComponent\n                            size={32}\n                            className={`${!unlocked ? 'text-slate-600' : 'text-slate-300'}`}\n                          />\n                        </div>\n                        {!unlocked && (\n                          <Info size={16} className=\"text-slate-500\" />\n                        )}\n                      </div>\n                      {/* Name and Description - Center Aligned */}\n                      <div className=\"text-center\">\n                        <div\n                          className={`text-sm font-bold ${!unlocked ? 'text-slate-500' : 'text-yellow-400'}`}\n                        >\n                          {effect.name}\n                        </div>\n                        <div\n                          className={`text-xs ${!unlocked ? 'text-slate-600' : 'text-slate-400'}`}\n                        >\n                          {effect.description}\n                        </div>\n                      </div>\n                      {isSelected && (\n                        <div className=\"absolute top-1 right-1 bg-yellow-400 text-black text-[9px] font-bold px-1.5 py-0.5 rounded\">\n                          ACTIVE\n                        </div>\n                      )}\n                    </div>\n                  </button>\n                  {/* Achievement Info Popup - CSS hover/focus based */}\n                  <div\n                    className={`absolute z-50 ",
+      "tokens": 221,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 391,
+        "end": 424,
+        "startLoc": {
+          "line": 391,
+          "column": 126,
+          "position": 2691
+        },
+        "endLoc": {
+          "line": 424,
+          "column": 47,
+          "position": 2912
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 235,
+        "end": 312,
+        "startLoc": {
+          "line": 235,
+          "column": 36,
+          "position": 1529
+        },
+        "endLoc": {
+          "line": 312,
+          "column": 49,
+          "position": 2062
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 15,
+      "fragment": "}\n                    }}\n                    disabled={!unlocked}\n                    className={`relative p-3 rounded-lg border-2 transition-all duration-300 w-full ${\n                      !unlocked\n                        ? 'bg-slate-800/50 border-slate-600 opacity-70 cursor-not-allowed'\n                        : isSelected\n                          ? 'bg-yellow-900/30 border-yellow-400 ring-2 ring-yellow-400/20'\n                          : 'bg-slate-800/70 border-slate-600 hover:border-yellow-400/50 hover:scale-105'\n                    }`}\n                  >\n                    <div className=\"flex flex-col gap-2 items-center\">\n                      {/* Effect Preview with Info Icon */}\n                      <div className=\"flex items-center justify-center gap-2\">\n                        <",
+      "tokens": 72,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 376,
+        "end": 390,
+        "startLoc": {
+          "line": 376,
+          "column": 23,
+          "position": 2606
+        },
+        "endLoc": {
+          "line": 390,
+          "column": 26,
+          "position": 2678
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 245,
+        "end": 259,
+        "startLoc": {
+          "line": 245,
+          "column": 23,
+          "position": 1616
+        },
+        "endLoc": {
+          "line": 259,
+          "column": 26,
+          "position": 1688
+        }
+      }
+    },
+    {
+      "format": "jsx",
+      "lines": 28,
+      "fragment": "<IconComponent\n                            size={32}\n                            className={`${!unlocked ? 'text-slate-600' : 'text-slate-300'}`}\n                          />\n                        </div>\n                        {!unlocked && (\n                          <Info size={16} className=\"text-slate-500\" />\n                        )}\n                      </div>\n                      {/* Name and Description - Center Aligned */}\n                      <div className=\"text-center\">\n                        <div\n                          className={`text-sm font-bold ${!unlocked ? 'text-slate-500' : 'text-yellow-400'}`}\n                        >\n                          {effect.name}\n                        </div>\n                        <div\n                          className={`text-xs ${!unlocked ? 'text-slate-600' : 'text-slate-400'}`}\n                        >\n                          {effect.description}\n                        </div>\n                      </div>\n                      {isSelected && (\n                        <div className=\"absolute top-1 right-1 bg-yellow-400 text-black text-[9px] font-bold px-1.5 py-0.5 rounded\">\n                          ACTIVE\n                        </div>\n                      )}\n                    </",
+      "tokens": 195,
+      "firstFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 393,
+        "end": 420,
+        "startLoc": {
+          "line": 393,
+          "column": 27,
+          "position": 2696
+        },
+        "endLoc": {
+          "line": 420,
+          "column": 23,
+          "position": 2891
+        }
+      },
+      "secondFile": {
+        "name": "src/components/drawers/CosmeticsDrawer.jsx",
+        "start": 278,
+        "end": 306,
+        "startLoc": {
+          "line": 278,
+          "column": 27,
+          "position": 1819
+        },
+        "endLoc": {
+          "line": 306,
+          "column": 24,
+          "position": 2015
+        }
+      }
+    }
+  ]
+}

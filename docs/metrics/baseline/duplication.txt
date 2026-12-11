@@ -1,0 +1,12 @@
+duplicated lines: 324 / 5443 (5.95 %)
+clones: 9
+
+9 lines	src/components/skills/SkillCard.jsx:178-186	src/components/skills/SkillCard.jsx:169-175
+14 lines	src/components/modals/ResetModal.jsx:56-69	src/components/ui/ParentalVerificationModal.jsx:79-92
+134 lines	src/components/drawers/MenuDrawer.jsx:41-174	src/components/drawers/MenuDrawer_old.jsx:85-181
+13 lines	src/components/drawers/MenuDrawer.jsx:20-32	src/components/drawers/MenuDrawer_old.jsx:40-52
+15 lines	src/components/drawers/MenuDrawer.jsx:36-50	src/components/drawers/MenuDrawer_old.jsx:50-64
+80 lines	src/components/drawers/MenuDrawer.jsx:57-136	src/components/drawers/MenuDrawer_old.jsx:95-173
+29 lines	src/components/drawers/CosmeticsDrawer.jsx:259-287	src/components/drawers/CosmeticsDrawer.jsx:118-184
+15 lines	src/components/drawers/CosmeticsDrawer.jsx:244-258	src/components/drawers/CosmeticsDrawer.jsx:128-142
+24 lines	src/components/drawers/CosmeticsDrawer.jsx:261-284	src/components/drawers/CosmeticsDrawer.jsx:154-178

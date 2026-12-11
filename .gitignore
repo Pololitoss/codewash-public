@@ -1,0 +1,15 @@
+# macOS metadata
+._*
+.DS_Store
+
+CodeWashGame/dist/
+CodeWashGame/node_modules/
+CodeWashGame/release/
+CodeWashGame/coverage/
+
+# Clés locales (voir CodeWashGame/.env.example)
+CodeWashGame/.env
+
+
+# Images et sons de tiers : ne pas publier
+CodeWashGame/public/assets/

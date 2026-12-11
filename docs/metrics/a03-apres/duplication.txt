@@ -1,0 +1,15 @@
+duplicated lines: 223 / 5205 (4.28 %)
+clones: 12
+
+19 lines	src/components/modals/ResetModal.jsx:72-90	src/components/ui/ParentalVerificationModal.jsx:87-105
+14 lines	src/components/drawers/SettingsDrawer.jsx:90-103	src/components/drawers/SettingsDrawer.jsx:73-86
+16 lines	src/components/drawers/MenuDrawer.jsx:24-39	src/components/drawers/MenuDrawer_old.jsx:40-55
+23 lines	src/components/drawers/MenuDrawer.jsx:43-65	src/components/drawers/MenuDrawer_old.jsx:53-75
+9 lines	src/components/drawers/MenuDrawer.jsx:77-85	src/components/drawers/MenuDrawer_old.jsx:106-116
+10 lines	src/components/drawers/MenuDrawer.jsx:85-94	src/components/drawers/MenuDrawer_old.jsx:117-126
+27 lines	src/components/drawers/MenuDrawer.jsx:104-130	src/components/drawers/MenuDrawer_old.jsx:136-162
+19 lines	src/components/drawers/MenuDrawer.jsx:145-163	src/components/drawers/MenuDrawer_old.jsx:177-195
+21 lines	src/components/drawers/MenuDrawer.jsx:165-185	src/components/drawers/MenuDrawer_old.jsx:197-216
+34 lines	src/components/drawers/CosmeticsDrawer.jsx:391-424	src/components/drawers/CosmeticsDrawer.jsx:235-312
+15 lines	src/components/drawers/CosmeticsDrawer.jsx:376-390	src/components/drawers/CosmeticsDrawer.jsx:245-259
+28 lines	src/components/drawers/CosmeticsDrawer.jsx:393-420	src/components/drawers/CosmeticsDrawer.jsx:278-306

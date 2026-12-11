@@ -1,0 +1,43 @@
+     49,55 Mo  public/assets/sounds/bgm/piano3.wav
+     45,96 Mo  public/assets/sounds/bgm/calm1.wav
+     40,53 Mo  public/assets/sounds/bgm/calm3.wav
+     35,56 Mo  public/assets/sounds/bgm/calm2.wav
+     15,83 Mo  public/assets/sounds/bgm/piano2.wav
+     12,21 Mo  public/assets/items/book.gif
+     12,02 Mo  public/assets/sounds/bgm/piano1.wav
+      2,15 Mo  public/assets/items/axe.gif
+      2,07 Mo  public/assets/items/hoe.gif
+      1,81 Mo  public/assets/mobs/axolotl/axolotl_pink.gif
+      1,29 Mo  public/assets/mobs/boss/enderdragon.gif
+      1,25 Mo  public/assets/items/chests/ender_chest.gif
+      1,11 Mo  public/assets/mobs/axolotl/axolotl_red.gif
+      1,10 Mo  public/assets/mobs/axolotl/axolotl_green.gif
+      1,09 Mo  public/assets/mobs/axolotl/axolotl_brown.gif
+      1,08 Mo  public/assets/mobs/axolotl/axolotl_black.gif
+      1,05 Mo  public/assets/mobs/axolotl/axolotl_cyan.gif
+      1,00 Mo  public/assets/mobs/axolotl/axolotl_gold.gif
+      0,99 Mo  public/assets/mobs/hostile/blaze.gif
+      0,96 Mo  public/assets/skills/axolotl_blue.gif
+      0,96 Mo  public/assets/mobs/axolotl/axolotl_blue.gif
+      0,92 Mo  public/assets/skills/reading_icon.gif
+      0,75 Mo  public/assets/mobs/friendly/glowsquid.gif
+      0,74 Mo  public/assets/mobs/hostile/phantom.gif
+      0,64 Mo  public/assets/mobs/miniboss/elderguardian.gif
+      0,64 Mo  public/assets/mobs/hostile/guardian.gif
+      0,60 Mo  public/assets/mobs/boss/warden.gif
+      0,47 Mo  public/assets/mobs/hostile/ghast.gif
+      0,46 Mo  public/assets/mobs/friendly/squid.gif
+      0,43 Mo  public/assets/mobs/friendly/nautilus.gif
+      0,22 Mo  public/assets/skills/cleaning_icon.gif
+      0,19 Mo  public/assets/mobs/friendly/strider.gif
+      0,19 Mo  public/assets/items/chests/trapped_chest.gif
+      0,18 Mo  public/assets/mobs/friendly/allay.gif
+      0,17 Mo  public/assets/items/chests/chest.gif
+      0,07 Mo  public/assets/mobs/friendly/frog.gif
+      0,06 Mo  public/assets/mobs/friendly/sniffer.gif
+      0,06 Mo  public/assets/mobs/friendly/camel.gif
+
+Total GIF (32 fichiers) : 36,9 Mo
+Total musiques WAV (6 fichiers) : 199,4 Mo
+Dossier public/ : 252,6 Mo
+Build (dist/) : 253,0 Mo
